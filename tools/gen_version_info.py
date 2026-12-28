@@ -65,7 +65,7 @@ def read_version(version_py: str | Path = VERSION_PY) -> str:
         version_py: 版本源文件路径，默认 ``openly/share/version.py``。
 
     Returns:
-        版本号字符串，如 ``"3.0.0"``。
+        版本号字符串，如 ``"2.1.1"``。
 
     Raises:
         RuntimeError: 文件读取失败或未声明 ``__version__``。
@@ -89,7 +89,7 @@ def numeric_version(version: str) -> tuple[int, int, int, int]:
     只保留主版本号部分。
 
     Args:
-        version: SemVer 版本号，如 ``"3.1.0-beta.1"``。
+        version: SemVer 版本号，如 ``"2.2.0-beta.1"``。
 
     Returns:
         四元组，如 ``(3, 1, 0, 0)``。

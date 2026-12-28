@@ -8,9 +8,12 @@
   版本资源，Inno Setup 安装包再从 ``OpenLY.exe`` 读取，无需二次手写。
 
 格式遵循 SemVer：``MAJOR.MINOR.PATCH``；预发布可写
-``3.1.0-beta.1``（写入 Windows 版本资源时只保留数字部分）。
+``2.2.0-beta.1``（写入 Windows 版本资源时只保留数字部分）。
+
+发版时还要同步 ``README.md``、``TAGHISTORY.md`` 和 ``docs/release.md``，
+步骤见仓库 ``docs/release.md``。
 """
 
 from __future__ import annotations
 
-__version__ = "3.0.0"
+__version__ = "2.1.1"

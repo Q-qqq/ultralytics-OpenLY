@@ -9,7 +9,7 @@
 `import openly.share` 时：
 
 - `ROOT`：`share/__init__.py` 向上两级。源码运行是仓库根，打包后是 `_internal`。
-- `__version__`：只在 `share/version.py` 改。
+- `__version__`：只在 `share/version.py` 改。发版时同步 README、`TAGHISTORY.md` 并打 tag，步骤见 [发版与打 Tag](../release.md)。
 - `IMG_FORMATS`：允许的图像后缀集合。
 - `LOGGER`、`setup_logging`、`enable_error_popups`、`signal_log_handler`：见 `logging_.py`。日志文件 `ROOT/logs/app_YYYY-MM-DD.log`。
 - `_run_in_thread`：把阻塞函数丢进 asyncio 默认线程池，返回可 await 的 Future。数据集和训练的读盘用它。

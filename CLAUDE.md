@@ -36,3 +36,4 @@
 | docstring、类型注解、import 顺序、注释 | [注释规范](docs/comments.md) |
 | 日志级别、错误处理、弹窗、文件 IO 的 try/except | [日志与反馈](docs/logging.md) |
 | 安装 Python 包 | [依赖管理](docs/dependencies.md) |
+| 改版本号、写版本说明、打 tag | [发版与打 Tag](docs/release.md) |

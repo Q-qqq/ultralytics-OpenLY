@@ -2,6 +2,8 @@
 
 OpenLY 是基于 PySide6 和 Ultralytics 的 YOLO 标注、数据集管理与训练桌面工具。代码按 MVVM 分层，业务按模块切开，模块之间不互相持有 ViewModel 引用。
 
+当前版本 `2.1.1`。版本说明见仓库根目录 [TAGHISTORY.md](../TAGHISTORY.md)，发版和打 tag 见 [发版与打 Tag](release.md)。
+
 索引与始终生效的短规则见 [CLAUDE.md](../CLAUDE.md)。改某一层的写法时再读对应规范，不要把本文当成编码细则。
 
 目录划分、启动顺序、模块之间的信号、磁盘布局或任务类型分支变了，要在同一次改动里改本文；某个子模块的类、信号或落盘文件变了，同时改 [子模块](#子模块) 表里对应的文档。新增或删除模块时，补上或去掉该表以及 `CLAUDE.md` 的「按需阅读」链接。文档描述和代码不一致时，以代码为准并立刻改文档。
@@ -63,6 +65,7 @@ ViewModel → Model（纯数据 / IO，多数无 Qt）
 
 ```
 OpenLY.py                     # 启动脚本
+TAGHISTORY.md                 # 各版本说明
 openly/
 ├── shell/                    # 应用壳：application、主窗口、项目设置
 ├── modules/
@@ -76,6 +79,7 @@ openly/
 resources/                    # QSS、图标、YOLO 参数预设
 installer/                    # Inno Setup 安装脚本
 tools/                        # 版本信息等构建辅助
+docs/                         # 架构、模块与发版说明
 ```
 
 业务模块内部通常是 `views/`、`viewmodels/`、`models/`、`contracts/`。标注模块另有 `tools/`（按任务类型的策略）和 `services/`。

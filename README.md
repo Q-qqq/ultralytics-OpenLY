@@ -2,7 +2,9 @@
 
 **基于 PySide6 + Ultralytics 的 YOLO 桌面工具。** 标注、数据集、实验、训练、验证、预测和导出都在一个窗口里完成。
 
-当前版本 `3.0.0`｜Windows｜AGPL-3.0
+当前版本 `2.1.1`｜Windows｜AGPL-3.0
+
+版本说明见 [TAGHISTORY.md](TAGHISTORY.md)。
 
 ![OpenLY 主界面](resources/images/show1.png)
 
